@@ -1,0 +1,44 @@
+# STM32/CMake build output
+/build/
+/cmake-build-*/
+/out/
+/Debug/
+/Release/
+
+# Generated firmware and compiler artifacts
+*.elf
+*.hex
+*.bin
+*.map
+*.lst
+*.o
+*.obj
+*.su
+
+# CubeMX and local tooling temporary files
+/mx.scratch/
+/.codex-report-work/
+
+# CMake/Ninja generated files (in case a build directory is created elsewhere)
+CMakeFiles/
+CMakeCache.txt
+cmake_install.cmake
+build.ninja
+.ninja_deps
+.ninja_log
+compile_commands.json
+CMakeUserPresets.json
+*.user
+
+# IDE/editor caches and local files
+.vscode/ipch/
+.vscode/.browse.VC.db
+*.code-workspace
+*.swp
+*.swo
+*~
+
+# OS metadata
+.DS_Store
+Thumbs.db
+desktop.ini
